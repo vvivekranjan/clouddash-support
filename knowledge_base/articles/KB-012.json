@@ -1,0 +1,9 @@
+{
+  "id": "KB-012",
+  "title": "CloudDash Plan Details and Pricing",
+  "category": "billing",
+  "tags": ["pricing", "plans", "billing", "seats", "storage"],
+  "content": "CloudDash Plan Details and Pricing\n\nStarter Plan — $29/month (annual) or $39/month (monthly):\n- 1 cloud provider, 5 alerts, 3 seats included\n- Additional seats: $10/seat/month\n- Data retention: 7 days\n- Storage: 1 GB metric storage\n- Overage: $5 per additional GB\n\nPro Plan — $99/month (annual) or $129/month (monthly):\n- 3 cloud providers, 50 alerts, 10 seats included\n- Additional seats: $15/seat/month\n- Data retention: 30 days\n- Storage: 10 GB metric storage\n- Overage: $3 per additional GB\n- Includes webhook integrations, advanced dashboards, priority support\n\nEnterprise Plan — Custom pricing (contact sales):\n- Unlimited cloud providers, alerts, and seats\n- Data retention: 90 days (customizable up to 1 year)\n- Storage: 100 GB metric storage (expandable)\n- Includes SSO, custom RBAC, dedicated support, SLA guarantee\n- Volume discounts available for 100+ seats\n- Net-30 payment terms available\n\nBilling Cycle:\n- Monthly plans are billed on the same date each month.\n- Annual plans are billed upfront with a 25% discount over monthly pricing.\n- Plan changes (upgrades) take effect immediately with prorated charges.\n- Downgrades take effect at the end of the current billing cycle.\n\nPayment Methods:\n- Credit card (Visa, Mastercard, AmEx) — all plans\n- ACH bank transfer — Pro and Enterprise\n- Wire transfer — Enterprise only\n- Net-30 invoicing — Enterprise only (requires credit approval)\n\nTax:\n- Prices shown are before tax.\n- Sales tax is calculated based on your billing address.\n- Enterprise customers may provide tax-exempt certificates.",
+  "last_updated": "2026-04-15",
+  "applies_to": ["Starter", "Pro", "Enterprise"]
+}

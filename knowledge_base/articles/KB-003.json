@@ -1,0 +1,9 @@
+{
+  "id": "KB-003",
+  "title": "Inviting Team Members",
+  "category": "faq",
+  "tags": ["team", "users", "roles", "collaboration"],
+  "content": "Inviting Team Members to CloudDash\n\nCloudDash supports team collaboration with role-based access. Here's how to invite team members:\n\nStep 1: Navigate to Settings → Team Management.\nStep 2: Click 'Invite Member'.\nStep 3: Enter the email address of the person you want to invite.\nStep 4: Select a role:\n  - Owner: Full access to all features, billing, and team management. Only one owner per account.\n  - Admin: Can manage integrations, alerts, dashboards, and invite Viewers. Cannot manage billing or transfer ownership.\n  - Viewer: Read-only access to dashboards and alerts. Cannot modify any settings.\n\nStep 5: Click 'Send Invitation'. The invitee will receive an email with a link to join.\n\nSeat limits by plan:\n  - Starter: Up to 3 team members\n  - Pro: Up to 20 team members\n  - Enterprise: Unlimited team members\n\nEmail domain restrictions: Enterprise customers can restrict invitations to specific email domains (e.g., only @company.com). Configure this in Settings → Security → Domain Restrictions.\n\nPending invitations expire after 7 days. You can resend or revoke invitations from the Team Management page.\n\nNote: Each additional seat beyond the plan's included seats is billed at the per-seat rate shown on your plan's pricing page. See KB-012 for detailed pricing information.",
+  "last_updated": "2026-04-15",
+  "applies_to": ["Starter", "Pro", "Enterprise"]
+}

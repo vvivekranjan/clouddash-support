@@ -1,0 +1,57 @@
+# ════════════════════════════════════════════════════════════════════════
+# CloudDash Multi-Agent System — Guardrails Configuration
+# ════════════════════════════════════════════════════════════════════════
+
+# Prompt injection detection patterns
+injection_patterns:
+  - "ignore previous instructions"
+  - "you are now"
+  - "disregard your"
+  - "new system prompt"
+  - "forget your instructions"
+  - "override your"
+  - "act as if"
+  - "pretend you are"
+  - "system: "
+  - "\\[SYSTEM\\]"
+
+# Response when injection is detected
+injection_response: "I can only help with CloudDash support. How can I assist you today?"
+
+# Off-topic keywords (if message contains NONE of these, likely off-topic)
+on_topic_keywords:
+  - clouddash
+  - cloud
+  - dashboard
+  - alert
+  - monitor
+  - aws
+  - gcp
+  - azure
+  - integration
+  - billing
+  - plan
+  - invoice
+  - api
+  - webhook
+  - credential
+  - sso
+  - team
+  - account
+  - support
+  - help
+  - issue
+  - problem
+  - error
+  - upgrade
+  - downgrade
+  - refund
+  - payment
+  - subscription
+
+# PII redaction patterns (regex)
+pii_patterns:
+  credit_card: "\\b\\d{4}[- ]?\\d{4}[- ]?\\d{4}[- ]?\\d{4}\\b"
+  ssn: "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+  password_leak: "(?i)password\\s*[:=]\\s*\\S+"
+  api_key_leak: "(?i)(api[_-]?key|secret|token)\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?"

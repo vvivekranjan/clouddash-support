@@ -1,0 +1,9 @@
+{
+  "id": "KB-006",
+  "title": "Troubleshooting: Dashboard Loading Slowly",
+  "category": "troubleshooting",
+  "tags": ["dashboard", "performance", "slow", "troubleshooting"],
+  "content": "Troubleshooting: Dashboard Loading Slowly\n\nIf your CloudDash dashboard is loading slowly or timing out, try these steps:\n\n1. Clear Browser Cache:\n   - Clear your browser cache and cookies for app.clouddash.io.\n   - Try loading the dashboard in an incognito/private window.\n   - Ensure your browser is up-to-date (Chrome 90+, Firefox 88+, Safari 15+, Edge 90+).\n\n2. Check Data Range Selector:\n   - Large time ranges (e.g., 90 days) require more data processing.\n   - Try narrowing the time range to 24 hours or 7 days.\n   - Use the 'Auto' time range for optimal performance.\n\n3. Reduce Metric Count:\n   - Dashboards with more than 20 widgets may load slowly.\n   - Remove or consolidate widgets that display similar metrics.\n   - Use metric aggregation (avg, max, p95) instead of raw data points.\n\n4. Browser Console Errors:\n   - Open your browser's developer console (F12 → Console tab).\n   - Look for JavaScript errors or failed network requests.\n   - Share any error messages with support if the issue persists.\n\n5. Check CloudDash Status:\n   - Visit status.clouddash.io for any ongoing incidents.\n   - Subscribe to status updates for proactive notifications.\n\n6. Network Connectivity:\n   - Run a speed test to ensure adequate bandwidth.\n   - Check if your corporate firewall or VPN is throttling WebSocket connections.\n   - CloudDash uses WebSockets on port 443 for real-time updates.\n\nExpected load times:\n- Simple dashboard (5 widgets, 24h range): < 2 seconds\n- Complex dashboard (20 widgets, 7d range): < 5 seconds\n- If load times exceed these benchmarks consistently, contact support.",
+  "last_updated": "2026-04-15",
+  "applies_to": ["Starter", "Pro", "Enterprise"]
+}

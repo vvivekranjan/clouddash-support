@@ -1,0 +1,9 @@
+{
+  "id": "KB-004",
+  "title": "CloudDash Plan Tiers Overview",
+  "category": "faq",
+  "tags": ["plans", "pricing", "features", "tiers"],
+  "content": "CloudDash Plan Tiers Overview\n\nCloudDash offers three plan tiers designed for teams of all sizes:\n\nStarter Plan:\n- 1 cloud provider integration\n- Up to 5 active alerts\n- 3 team members\n- 7-day data retention\n- 5-minute data refresh interval\n- Community support (forums)\n- Basic dashboards (up to 5)\n- 60 API requests per minute\n\nPro Plan:\n- Up to 3 cloud provider integrations\n- Up to 50 active alerts\n- 20 team members\n- 30-day data retention\n- 1-minute data refresh interval\n- Priority email support (24-hour response)\n- Advanced dashboards (unlimited)\n- Custom alert rules with multi-condition logic\n- Cross-cloud cost comparison reports\n- 300 API requests per minute\n- Webhook integrations\n\nEnterprise Plan:\n- Unlimited cloud provider integrations\n- Unlimited alerts\n- Unlimited team members\n- 90-day data retention\n- 1-minute data refresh interval\n- Dedicated support with named account manager\n- SSO (SAML 2.0 and OIDC)\n- Custom RBAC roles\n- Multi-cloud alert rules\n- SLA: 99.9% uptime guarantee\n- 1000 API requests per minute\n- Audit log (90-day retention)\n- On-premises deployment option\n- Custom data retention policies\n\nAll plans include: HTTPS encryption, 2FA, and access to the CloudDash API. See KB-012 for detailed pricing information.",
+  "last_updated": "2026-04-15",
+  "applies_to": ["Starter", "Pro", "Enterprise"]
+}

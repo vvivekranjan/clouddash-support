@@ -1,0 +1,25 @@
+# ════════════════════════════════════════════════════════════════════════
+# CloudDash Multi-Agent System — Limits Configuration
+# ════════════════════════════════════════════════════════════════════════
+
+# Rate limiting
+rate_limiting:
+  max_requests_per_minute: 20
+  max_tokens_per_session: 50000
+
+# Token window sizes
+context_window:
+  max_history_turns: 6
+  max_kb_chunks: 3
+  max_tokens_per_call: 1024
+
+# Retry config
+retry:
+  max_retries: 2
+  base_backoff_seconds: 2
+  retry_on_status_codes: [429, 500, 503]
+
+# Timeouts
+timeouts:
+  llm_call_seconds: 30
+  retrieval_seconds: 10

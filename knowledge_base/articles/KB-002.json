@@ -1,0 +1,9 @@
+{
+  "id": "KB-002",
+  "title": "Supported Cloud Providers",
+  "category": "faq",
+  "tags": ["aws", "gcp", "azure", "integrations"],
+  "content": "Supported Cloud Providers\n\nCloudDash supports monitoring and cost optimization for three major cloud providers:\n\nAWS (Amazon Web Services):\n- CloudWatch metrics ingestion (CPU, memory, network, custom metrics)\n- Cost Explorer integration for real-time spend tracking\n- EC2, RDS, Lambda, S3, and ECS monitoring\n- Required IAM permissions: CloudWatch:GetMetricData, CloudWatch:ListMetrics, ce:GetCostAndUsage, logs:DescribeLogGroups\n- Starter plan: 1 AWS account, Pro plan: up to 3 AWS accounts, Enterprise: unlimited\n\nGCP (Google Cloud Platform):\n- Cloud Monitoring metrics (Compute Engine, Cloud SQL, GKE, Cloud Functions)\n- Billing export integration for cost tracking\n- Required roles: Monitoring Viewer, Cloud Asset Viewer, Billing Account Viewer\n- Service account JSON key required for authentication\n- Starter plan: 1 GCP project, Pro plan: up to 3 projects, Enterprise: unlimited\n\nAzure (Microsoft Azure):\n- Azure Monitor metrics (VMs, App Services, AKS, SQL Database)\n- Cost Management API integration\n- Required setup: App registration with Client ID, Tenant ID, and Client Secret\n- Required role: Monitoring Reader\n- Starter plan: 1 Azure subscription, Pro plan: up to 3 subscriptions, Enterprise: unlimited\n\nCross-cloud features:\n- Unified dashboard showing all providers side-by-side\n- Cross-cloud cost comparison reports (Pro and Enterprise only)\n- Multi-cloud alert rules (Enterprise only)\n- Data refresh interval: 5 minutes (Starter), 1 minute (Pro/Enterprise)",
+  "last_updated": "2026-04-15",
+  "applies_to": ["Starter", "Pro", "Enterprise"]
+}

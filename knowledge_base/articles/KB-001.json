@@ -1,0 +1,9 @@
+{
+  "id": "KB-001",
+  "title": "How to Reset Your CloudDash API Key",
+  "category": "faq",
+  "tags": ["api-key", "authentication", "security"],
+  "content": "How to Reset Your CloudDash API Key\n\nIf you need to rotate or reset your CloudDash API key, follow these steps carefully. Note that revoking an API key immediately invalidates it — any integrations using the old key will stop working.\n\nStep 1: Navigate to Settings → API Keys in your CloudDash dashboard.\nStep 2: Locate the API key you want to reset. You'll see a partial key displayed (last 4 characters).\nStep 3: Click the 'Revoke' button next to the key. Confirm the revocation when prompted.\nStep 4: Click 'Generate New Key'. Your new key will be displayed once — copy it immediately.\nStep 5: Update your integrations with the new API key. Common locations include:\n  - Environment variables in your deployment scripts\n  - CI/CD pipeline secrets\n  - Third-party integrations (Slack, PagerDuty, etc.)\n  - CloudDash CLI configuration (~/.clouddash/config.json)\n\nSecurity Warning: Never share your API key in public repositories, chat messages, or support tickets. If you believe your key has been compromised, revoke it immediately and generate a new one.\n\nAPI keys never expire automatically — you must manually rotate them. We recommend rotating keys every 90 days as a security best practice.\n\nAll API key operations are logged in your account's audit trail (Settings → Audit Log). Enterprise customers can enforce key rotation policies through their admin panel.",
+  "last_updated": "2026-04-15",
+  "applies_to": ["Starter", "Pro", "Enterprise"]
+}

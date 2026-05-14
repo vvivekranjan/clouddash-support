@@ -1,0 +1,25 @@
+# ════════════════════════════════════════════════════════════════════════
+# CloudDash Multi-Agent System — Routing Configuration
+# ════════════════════════════════════════════════════════════════════════
+
+# Intent → agent mapping
+intent_routing:
+  TECHNICAL: technical
+  BILLING: billing
+  ACCOUNT: technical  # Account issues handled by technical with KB
+  GENERAL: technical   # Default to technical for general queries
+  MULTI_INTENT: technical  # Start with first domain, then handover
+
+# Confidence thresholds
+confidence:
+  min_routing_confidence: 0.6
+  ambiguity_threshold: 0.3  # If top two intents are within this gap, ask clarifying question
+
+# Multi-intent rules
+multi_intent:
+  strategy: sequential  # sequential | parallel
+  priority_order:
+    - TECHNICAL
+    - BILLING
+    - ACCOUNT
+    - GENERAL
